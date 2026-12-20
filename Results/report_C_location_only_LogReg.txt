@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+   Stone Age      0.921     0.369     0.526      7731
+  Bronze Age      0.071     0.666     0.129       308
+    Iron Age      0.245     0.750     0.369      1007
+
+    accuracy                          0.421      9046
+   macro avg      0.412     0.595     0.342      9046
+weighted avg      0.816     0.421     0.495      9046
